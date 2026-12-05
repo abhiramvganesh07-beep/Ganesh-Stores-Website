@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ganesh Stores - fresh sweets, spice powders from Guruvayur and Thrissur. No preservatives.">
+  <title>Contact | Ganesh Stores</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Mukta:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo"><img src="images/logo.png" alt="Ganesh Stores logo"><span>Ganesh Stores<small>Quality served, no preservatives</small></span></a>
+    <button id="menu-btn" aria-label="Open menu">&#9776;</button>
+    <nav>
+      <ul id="menu-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="kasavu"></div>
+<section>
+  <div class="container two-col">
+    <div>
+      <h2>Visit or Call Us</h2>
+      <h3>Guruvayur (main branch)</h3>
+      <p>Inner Ring Rd, West Nada, Guruvayur, Kerala 680101<br>Phone: +91 98471 75717<br>Timings: [TIMINGS]</p>
+      <br>
+      <h3>Thrissur branch</h3>
+      <p>Top Towers, Shornur Rd, beside Mariamman Temple / Kausthubam Hall, Naikkanal / Peringavu, Thrissur, Kerala 680020<br>Phone: +91 98471 75717<br>Timings: [TIMINGS]</p>
+      <br>
+      <p>Contact: Sangeetha Ganesh<br>Phone / WhatsApp: <a href="https://wa.me/919847175717">+91 98471 75717</a><br>Email: [EMAIL]</p>
+      <br>
+      <p><strong>Thrissur:</strong> we offer home delivery.<br>
+      <strong>India and abroad:</strong> we send by courier. Fill in the form and we will contact you about the courier charges and delivery time.</p>
+    </div>
+
+    <div>
+      <h2>Order / Inquiry Form</h2>
+      <form id="order-form">
+        <label for="name">Your name</label>
+        <input type="text" id="name">
+        <label for="phone">Phone / WhatsApp number</label>
+        <input type="text" id="phone">
+        <label for="place">Delivery to</label>
+        <select id="place">
+          <option>Thrissur (home delivery)</option>
+          <option>Elsewhere in India (courier)</option>
+          <option>Outside India (courier)</option>
+        </select>
+        <label for="items">Items you want (filled from your order list)</label>
+        <textarea id="items" rows="6"></textarea>
+        <br><br>
+        <button type="submit" class="btn">Send Order Request</button>
+        <p id="msg"></p>
+      </form>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <p>Ganesh Stores, Guruvayur &amp; Thrissur, Kerala | Phone / WhatsApp: +91 98471 75717 | Email: [EMAIL]</p>
+    <p>Since 1972 &bull; Quality served, no preservatives. &copy; 2026 Ganesh Stores. Student project website.</p>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919847175717" target="_blank" aria-label="Chat on WhatsApp">WhatsApp us</a>
+<script src="script.js"></script>
+</body>
+</html>

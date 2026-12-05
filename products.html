@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ganesh Stores - fresh sweets, spice powders from Guruvayur and Thrissur. No preservatives.">
+  <title>Products | Ganesh Stores</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Mukta:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo"><img src="images/logo.png" alt="Ganesh Stores logo"><span>Ganesh Stores<small>Quality served, no preservatives</small></span></a>
+    <button id="menu-btn" aria-label="Open menu">&#9776;</button>
+    <nav>
+      <ul id="menu-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<div class="kasavu"></div>
+<section>
+  <div class="container">
+    <h2>Our Products</h2>
+    <p>Choose what you want and add it to your list. We will confirm availability and courier details after you send your request.</p>
+    <br>
+    <div class="filters">
+      <button class="on" data-cat="all">All</button>
+      <button data-cat="sweets">Sweets</button>
+      <button data-cat="savoury">Snacks &amp; Dishes</button>
+      <button data-cat="spices">Spice Powders</button>
+    </div>
+    <div class="grid" id="product-list"></div>
+
+    <div class="cart-box">
+      <h2>Your Order List (<span id="cart-count">0</span> items)</h2>
+      <div id="cart-items"></div>
+      <br>
+      <a href="contact.html" class="btn">Send Order Request</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <p>Ganesh Stores, Guruvayur &amp; Thrissur, Kerala | Phone / WhatsApp: +91 98471 75717 | Email: [EMAIL]</p>
+    <p>Since 1972 &bull; Quality served, no preservatives. &copy; 2026 Ganesh Stores. Student project website.</p>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/919847175717" target="_blank" aria-label="Chat on WhatsApp">WhatsApp us</a>
+<script src="script.js"></script>
+</body>
+</html>
